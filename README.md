@@ -60,8 +60,11 @@ cd nusadrive-web
 npm install
 npm run dev
 ```
+Buka **https://localhost:5173**
 
+## Atau jika ingin melihat tampilannya
 Buka **https://nusadrive-web.vercel.app**
+
 
 | Coba | Caranya |
 |---|---|
